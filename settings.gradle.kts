@@ -1,10 +1,9 @@
 pluginManagement {
-    repositories {
-        maven { url = uri("[https://maven.google.com](https://maven.google.com)") } 
+    repositories } 
+google()
 
-
-        mavenCentral()
-        gradlePluginPortal()
+        
+        
     }
 }
 dependencyResolutionManagement {

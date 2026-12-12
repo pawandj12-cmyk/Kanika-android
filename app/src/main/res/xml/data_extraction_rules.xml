@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="kanika_secure_keys.xml" />
+    </cloud-backup>
+</data-extraction-rules>

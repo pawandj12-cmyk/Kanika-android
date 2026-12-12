@@ -1,0 +1,26 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+captures/
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# Signing & Secrets (Never commit to GitHub)
+*.keystore
+*.jks
+*.p12
+keystore.properties
+google-services.json
+.env
+.env.*
+secrets/
+
+# Python Backend
+backend/__pycache__/
+backend/.venv/
+backend/*.db
+*.pyc

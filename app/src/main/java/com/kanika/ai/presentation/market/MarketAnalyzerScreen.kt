@@ -643,7 +643,10 @@ fun MarketAnalyzerScreen(viewModel: MarketViewModel) {
 
 @Composable
 private fun IndicatorRow(l1: String, v1: String, l2: String, v2: String) {
-    Row(
+ val palette = LocalKanikaTheme.current
+
+
+   Row(
         modifier = Modifier
             .fillMaxWidth()
             .padding(vertical = 4.dp),
@@ -662,7 +665,16 @@ private fun IndicatorRow(l1: String, v1: String, l2: String, v2: String) {
 
 @Composable
 private fun AdapterCard(verdict: AiAdapterVerdict) {
-    Column(
+    val palette = LocalKanikaTheme.current
+
+
+
+Column(
+
+
+
+
+
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(10.dp))

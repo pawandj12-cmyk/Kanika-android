@@ -459,7 +459,7 @@ class AiApiService(
             )
         }
     }
-    private fun parseClaudeResponse(raw: String, requestBytes: Long, model: String): AiCompletionResponse {
+    internal fun parseClaudeResponse(raw: String, requestBytes: Long, model: String): AiCompletionResponse {
         val root = JsonParser.parseString(raw).asJsonObject
         val text = root.getAsJsonArray("content")
             ?.firstOrNull()?.asJsonObject

@@ -459,5 +459,22 @@ class AiApiService(
             )
         }
     }
-
+    private fun parseClaudeResponse(raw: String, requestBytes: Long, model: String): AiCompletionResponse {
+        val root = JsonParser.parseString(raw).asJsonObject
+        val text = root.getAsJsonArray("content")
+            ?.firstOrNull()?.asJsonObject
+            ?.get("text")?.asString
+            ?: error("Empty response from Claude.")
+        val usage = root.getAsJsonObject("usage")
+        val pTokens = usage?.get("input_tokens")?.asInt ?: 0
+        val cTokens = usage?.get("output_tokens")?.asInt ?: 0
+        return AiCompletionResponse(
+            text = text.trim(),
+            bytesTransferred = requestBytes + raw.length.toLong(),
+            promptTokens = pTokens,
+            completionTokens = cTokens,
+            estimatedCostUsd = estimateCostUsd(AiProvider.CLAUDE, model, pTokens, cTokens)
+        )
+       }
 }
+

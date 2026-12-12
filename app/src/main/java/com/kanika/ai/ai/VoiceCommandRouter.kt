@@ -121,7 +121,8 @@ object VoiceCommandRouter {
         }
 
         // Theme commands
-        if (q.contains("crimson") || q.contains("क्रिमसन") || q.contains("red theme")) {
+                if (q.contains("crimson") || q.contains("क्रिमसन") || q.contains("ultron") || q.contains("अल्ट्रॉन") || q.contains("red theme")) {
+
             return VoiceAction.SwitchTheme(KanikaThemePreset.ULTRON_CRIMSON)
         }
         if (q.contains("emerald") || q.contains("एमरल्ड") || q.contains("green theme")) {

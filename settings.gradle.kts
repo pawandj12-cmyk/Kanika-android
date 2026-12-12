@@ -1,13 +1,9 @@
- pluginManagement {
+pluginManagement {
     repositories {
         mavenCentral()
         google()
         gradlePluginPortal()
     }
-}
-   
-        
-    
 }
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
@@ -17,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "KANIKA"
-
+include(":app")
